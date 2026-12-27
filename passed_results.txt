@@ -1,19 +1,48 @@
-TECHNIFY SQA TESTING – PASSED RESULTS
+TECHNIFY WEBSITE TEST REPORT
 
-1. Browser Launch Test – PASSED
-2. Project Setup Test – PASSED
-3. HTTP Status Check – PASSED (200 OK)
-4. Website Response Time – 1.96 seconds
-5. HTML Test Report – Generated Successfully
+TEST RESULTS
 
-Total Automation Tests: 2/2 Passed
+TC-01: Browser Launch
+Result: PASS
 
-PENDING:
-- Live Functional Testing
-- Security Issue Investigation
+TC-02: Project Setup
+Result: PASS
 
-Google Safe Browsing:
-This site is unsafe.
+TC-03: Website HTTP Response
+Result: PASS (200 OK)
 
-Note:
-Automation tests verify the framework, not Technify functionality.
+TC-04: Response Time
+Result: PASS (1.96 Seconds)
+
+TC-05: HTML Report Generation
+Result: PASS
+
+
+SUMMARY
+
+Total Tests: 2
+Passed: 2
+Failed: 0
+
+
+SECURITY TEST
+
+TC-06: Google Safe Browsing
+Result: WARNING
+Details: This site is unsafe.
+Bug ID: BUG-SEC-001
+Status: OPEN
+
+
+PENDING TESTS
+
+1. Login Testing
+2. Signup Testing
+3. Form Testing
+4. Functional Testing
+5. Security Investigation
+
+
+NOTE:
+Automation tests were performed on the testing framework.
+Technify functional testing is still pending.
