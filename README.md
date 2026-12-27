@@ -1,14 +1,15 @@
+@'
 # Technify Website Automation Testing
 
 ## Project Overview
-Browser automation testing project using Python, Playwright and Pytest.
+Browser automation framework using Python, Playwright and Pytest.
 
 ## Technologies
 - Python 3.14
 - Playwright
 - Pytest
 - Chromium
-- GitHub
+- Git and GitHub
 
 ## Current Test Results
 - Total Tests: 2
@@ -21,10 +22,15 @@ pytest -v
 ## Generate HTML Report
 pytest -v --html=report.html --self-contained-html
 
-## Test Coverage
-- Browser launch verification
+## Current Test Coverage
+- Chromium browser launch
 - Example Domain title validation
 - Project setup verification
 
-## Important
-Technify production website testing has not yet been performed.
+## Important Note
+The current tests verify the automation framework.
+Technify production website has not yet been tested.
+
+## Author
+SQA Automation Testing Project
+'@ | Set-Content -Encoding UTF8 README.md
