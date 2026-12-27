@@ -1,14 +1,14 @@
 # Technify Website Automation Testing
 
 ## Project Overview
-This project is an automated testing framework built with Python, Playwright and Pytest.
+Browser automation framework using Python, Playwright and Pytest.
 
-## Technologies Used
+## Technologies
 - Python 3.14
 - Playwright
 - Pytest
 - Chromium
-- Git & GitHub
+- Git and GitHub
 
 ## Test Results
 - Total Tests: 2
@@ -21,5 +21,11 @@ This project is an automated testing framework built with Python, Playwright and
 - Project setup verification
 
 ## Run Tests
-```bash
 pytest -v
+
+## Generate HTML Report
+pytest -v --html=report.html --self-contained-html
+
+## Important Note
+Technify production website has not yet been tested.
+Current tests verify the automation framework only.
