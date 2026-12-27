@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technify | SQA Testing Dashboard</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: #f4f6fa;
+    color: #172033;
+    line-height: 1.6;
+}
+
+header {
+    background: #111c35;
+    color: white;
+    padding: 25px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.logo span {
+    color: #54d6c2;
+}
+
+nav a {
+    color: #dce6f5;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 65px 8% 55px;
+    background: linear-gradient(120deg, #14213d, #203d63);
+    color: white;
+}
+
+.eyebrow {
+    color: #65dfca;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.hero p {
+    color: #d0dced;
+    max-width: 650px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 22px;
+}
+
+.section-title {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e6eaf0;
+    border-radius: 12px;
+    padding: 23px;
+    box-shadow: 0 5px 20px rgba(20,35,60,.04);
+}
+
+.card small {
+    color: #6b778c;
+    font-weight: 600;
+}
+
+.number {
+    font-size: 34px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.green { color: #15966e; }
+.red { color: #d04444; }
+.orange { color: #d18a24; }
+.blue { color: #2764bd; }
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px 8px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 14px;
+}
+
+th {
+    color: #6b778c;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.status {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 5px 10px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.pass {
+    color: #13845f;
+    background: #e4f7ef;
+}
+
+.warning {
+    color: #a76812;
+    background: #fff2d9;
+}
+
+.pending {
+    color: #58677c;
+    background: #edf1f6;
+}
+
+.security {
+    border-left: 4px solid #e2a13a;
+}
+
+.security h3 {
+    margin-bottom: 10px;
+}
+
+.security p, .description {
+    color: #68758a;
+    font-size: 14px;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links a {
+    display: block;
+    text-decoration: none;
+    color: #245bb1;
+    background: #f2f6fc;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-weight: 650;
+    font-size: 14px;
+}
+
+.links a:hover {
+    background: #e4edf9;
+}
+
+.note {
+    margin-top: 22px;
+    background: #eef4fc;
+    border-radius: 10px;
+    padding: 18px;
+    color: #43536b;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #758197;
+    border-top: 1px solid #e4e8ef;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+@media(max-width: 750px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    nav a {
+        margin-left: 0;
+        margin-right: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">TECHNIFY <span>SQA</span></div>
+        <div>
+            <a href="#results">Test Results</a>
+            <a href="#security">Security</a>
+            <a href="#reports">Reports</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="eyebrow">SOFTWARE QUALITY ASSURANCE</div>
+    <h1>Website Automation<br>Testing Dashboard</h1>
+    <p>
+        A testing project using Python, Playwright and Pytest
+        to verify the automation framework and document website
+        testing observations.
+    </p>
+</section>
+
+<main class="container">
+
+    <h2 class="section-title">Project Overview</h2>
+
+    <section class="stats">
+        <div class="card">
+            <small>Total Automation Tests</small>
+            <div class="number blue">2</div>
+        </div>
+
+        <div class="card">
+            <small>Passed</small>
+            <div class="number green">2</div>
+        </div>
+
+        <div class="card">
+            <small>Failed</small>
+            <div class="number red">0</div>
+        </div>
+
+        <div class="card">
+            <small>HTTP Response</small>
+            <div class="number green">200 OK</div>
+        </div>
+    </section>
+
+    <section id="results" class="content-grid">
+
+        <div class="card">
+            <h2 class="section-title">Test Results</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Test Case</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Browser Launch Test</td>
+                        <td><span class="status pass">PASS</span></td>
+                    </tr>
+                    <tr>
+                        <td>Project Setup Test</td>
+                        <td><span class="status pass">PASS</span></td>
+                    </tr>
+                    <tr>
+                        <td>HTTP Status Check</td>
+                        <td><span class="status pass">200 OK</span></td>
+                    </tr>
+                    <tr>
+                        <td>Response Time</td>
+                        <td>1.96 seconds</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card" id="security">
+            <h2 class="section-title">Security Observation</h2>
+
+            <div class="security card">
+                <h3>Google Safe Browsing</h3>
+                <span class="status warning">WARNING</span>
+                <p style="margin-top:12px">
+                    Google Safe Browsing currently displays:
+                    "This site is unsafe."
+                </p>
+                <p style="margin-top:10px">
+                    Bug ID: BUG-SEC-001<br>
+                    Status: Open – Investigation Required
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="card" style="margin-top:22px">
+        <h2 class="section-title">Pending Testing</h2>
+        <p class="description">
+            The following activities have not yet been completed:
+        </p>
+        <p style="margin-top:14px">
+            <span class="status pending">PENDING</span>
+            &nbsp; Login, Signup, Forms and Functional Testing
+        </p>
+        <p style="margin-top:12px">
+            <span class="status pending">PENDING</span>
+            &nbsp; Security Investigation
+        </p>
+    </section>
+
+    <section class="card" id="reports" style="margin-top:22px">
+        <h2 class="section-title">Project Reports</h2>
+
+        <div class="links">
+            <a href="report.html">View HTML Automation Test Report →</a>
+            <a href="passed_results.txt">View Passed Test Results →</a>
+            <a href="security_bug_report.txt">View Security Bug Report →</a>
+        </div>
+    </section>
+
+    <div class="note">
+        <strong>Testing Note:</strong>
+        The two passed automation tests verify the testing framework
+        using Example Domain and project setup checks. They do not
+        represent completed functional testing of Technify.
+        The live functional testing is pending.
+    </div>
+
+</main>
+
+<footer>
+    Technify SQA Testing Project | Python • Playwright • Pytest
+    <br>
+    Automation Testing Documentation
+</footer>
+
+</body>
+</html>
