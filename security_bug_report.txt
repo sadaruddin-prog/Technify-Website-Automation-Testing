@@ -1,0 +1,39 @@
+TECHNIFY WEBSITE – SECURITY BUG REPORT
+
+Bug ID: BUG-SEC-001
+Website: https://technifyltd.com/
+Module: Website Security
+Bug Title: Website flagged as unsafe by Google Safe Browsing
+
+Severity: Critical
+Priority: High
+Status: Open
+
+Environment:
+Browser: Google Chrome
+OS: Windows 11
+
+Actual Result:
+Google Safe Browsing displays:
+"This site is unsafe."
+
+Expected Result:
+Website should not trigger Google Safe Browsing security warnings.
+
+Evidence:
+Google Safe Browsing warning screenshot.
+
+Additional Observation:
+HTTP Status: 200 OK
+Response Time: 1.96 seconds
+
+Note:
+HTTP 200 does not confirm website security.
+Live functional automation is on hold pending security investigation.
+
+Recommendation:
+Website owner should investigate the warning,
+review the website for compromised content,
+and request a Google Safe Browsing review after remediation.
+
+Tested By: SQA Tester
